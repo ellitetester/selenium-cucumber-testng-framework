@@ -1,0 +1,18 @@
+# Maven
+/target/
+
+# Eclipse
+/.settings/
+/.classpath
+/.project
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# TestNG Reports
+/test-output/
